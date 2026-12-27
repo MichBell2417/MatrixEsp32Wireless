@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1430" height="920" viewBox="0 0 1430 920" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1430" height="920" fill="#ffffff"/>
+<text x="715" y="45" font-size="28" text-anchor="middle" font-weight="bold" fill="#1c1c28">Matrice Magica: schema dei collegamenti</text>
+<g transform="translate(230,0)">
+<polyline points="115,240 115,170 190,170" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="260,170 385,170" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="190" cy="170" r="6" fill="#d62828"/><circle cx="260" cy="170" r="6" fill="#d62828"/>
+<line x1="190" y1="170" x2="252" y2="145" stroke="#d62828" stroke-width="5"/>
+<text x="225" y="205" font-size="17" text-anchor="middle" font-weight="normal" fill="#1c1c28">Interruttore</text>
+<polygon points="385,148 385,192 425,170" fill="#1c1c28"/>
+<rect x="425" y="146" width="12" height="48" fill="#b8b8b8" stroke="#1c1c28" stroke-width="2"/>
+<text x="410" y="218" font-size="18" text-anchor="middle" font-weight="bold" fill="#1c1c28">Diodo 1N4001</text>
+<text x="410" y="240" font-size="16" text-anchor="middle" font-weight="normal" fill="#1c1c28">caduta 0,8 V</text>
+<text x="410" y="260" font-size="14" text-anchor="middle" font-weight="normal" fill="#555">fascetta verso l'ESP</text>
+<polyline points="437,170 540,170 540,320 580,320" fill="none" stroke="#ef7d00" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="540,260 580,260" fill="none" stroke="#ef7d00" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="490" cy="170" r="8" fill="#ef7d00"/>
+<circle cx="540" cy="260" r="8" fill="#ef7d00"/>
+<polyline points="310,170 310,95 860,95 860,480 940,480" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="310" cy="170" r="8" fill="#d62828"/>
+<text x="585" y="83" font-size="16" text-anchor="middle" font-weight="normal" fill="#d62828">VCC matrice: preso PRIMA del diodo</text>
+<polyline points="490,170 490,412" fill="none" stroke="#ef7d00" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="490,434 490,680" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round"/>
+<rect x="458" y="412" width="64" height="7" fill="#1c1c28"/>
+<rect x="458" y="430" width="64" height="7" fill="#1c1c28"/>
+<text x="450" y="405" font-size="26" text-anchor="middle" font-weight="bold" fill="#d62828">+</text>
+<text x="450" y="462" font-size="26" text-anchor="middle" font-weight="bold" fill="#1c1c28">−</text>
+<text x="475" y="500" font-size="17" text-anchor="end" font-weight="bold" fill="#1c1c28">Condensatore</text>
+<text x="475" y="522" font-size="17" text-anchor="end" font-weight="bold" fill="#1c1c28">220 µF 10 V</text>
+<text x="475" y="544" font-size="14" text-anchor="end" font-weight="normal" fill="#555">striscia verso GND</text>
+<rect x="30" y="240" width="140" height="280" rx="10" fill="#fef9c3" stroke="#1c1c28" stroke-width="3"/>
+<text x="115" y="268" font-size="17" text-anchor="middle" font-weight="bold" fill="#d62828">OUT+</text>
+<text x="115" y="507" font-size="17" text-anchor="middle" font-weight="bold" fill="#1c1c28">OUT−</text>
+<text x="42" y="306" font-size="17" text-anchor="start" font-weight="bold" fill="#d62828">B+</text>
+<text x="42" y="466" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">B−</text>
+<text x="100" y="355" font-size="22" text-anchor="middle" font-weight="bold" fill="#1c1c28">TP4056</text>
+<text x="100" y="378" font-size="14" text-anchor="middle" font-weight="normal" fill="#1c1c28">con protezione</text>
+<circle cx="62" cy="405" r="8" fill="#d62828"/><circle cx="62" cy="430" r="8" fill="#2563eb"/>
+<text x="78" y="410" font-size="14" text-anchor="start" font-weight="normal" fill="#1c1c28">in carica</text>
+<text x="78" y="435" font-size="14" text-anchor="start" font-weight="normal" fill="#1c1c28">carica finita</text>
+<rect x="35" y="228" width="40" height="14" rx="6" fill="#9ca3af" stroke="#1c1c28" stroke-width="2"/>
+<line x1="55" y1="228" x2="55" y2="150" stroke="#555" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="55" y="115" font-size="17" text-anchor="middle" font-weight="bold" fill="#1c1c28">Ingresso USB-C</text>
+<text x="55" y="137" font-size="17" text-anchor="middle" font-weight="normal" fill="#1c1c28">5 V</text>
+<polyline points="115,520 115,680 890,680 890,530 940,530" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="580,520 540,520 540,680" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="490" cy="680" r="8" fill="#222222"/>
+<circle cx="540" cy="680" r="8" fill="#222222"/>
+<text x="300" y="707" font-size="17" text-anchor="middle" font-weight="bold" fill="#1c1c28">GND in comune</text>
+<rect x="580" y="220" width="200" height="340" rx="10" fill="#dcfce7" stroke="#1c1c28" stroke-width="3"/>
+<text x="680" y="420" font-size="26" text-anchor="middle" font-weight="bold" fill="#1c1c28">ESP-01</text>
+<text x="680" y="445" font-size="16" text-anchor="middle" font-weight="normal" fill="#1c1c28">ESP8266</text>
+<text x="592" y="266" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">VCC</text>
+<text x="592" y="326" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">CH_PD</text>
+<text x="592" y="526" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">GND</text>
+<text x="768" y="266" font-size="17" text-anchor="end" font-weight="bold" fill="#1c1c28">GPIO2</text>
+<text x="768" y="326" font-size="17" text-anchor="end" font-weight="bold" fill="#1c1c28">GPIO0</text>
+<text x="768" y="386" font-size="17" text-anchor="end" font-weight="bold" fill="#1c1c28">RX</text>
+<text x="768" y="471" font-size="15" text-anchor="end" font-weight="normal" fill="#666">TX (libero)</text>
+<text x="768" y="516" font-size="15" text-anchor="end" font-weight="normal" fill="#666">RST (libero)</text>
+<rect x="940" y="220" width="210" height="340" rx="10" fill="#fee2e2" stroke="#1c1c28" stroke-width="3"/>
+<text x="954" y="266" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">DIN</text>
+<text x="954" y="326" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">CLK</text>
+<text x="954" y="386" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">CS</text>
+<text x="954" y="486" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">VCC</text>
+<text x="954" y="536" font-size="17" text-anchor="start" font-weight="bold" fill="#1c1c28">GND</text>
+<circle cx="1022" cy="305" r="5" fill="#c9a0a0"/>
+<circle cx="1037" cy="305" r="5" fill="#c9a0a0"/>
+<circle cx="1052" cy="305" r="5" fill="#c9a0a0"/>
+<circle cx="1067" cy="305" r="5" fill="#c9a0a0"/>
+<circle cx="1082" cy="305" r="5" fill="#c9a0a0"/>
+<circle cx="1097" cy="305" r="5" fill="#c9a0a0"/>
+<circle cx="1112" cy="305" r="5" fill="#c9a0a0"/>
+<circle cx="1127" cy="305" r="5" fill="#c9a0a0"/>
+<circle cx="1022" cy="320" r="5" fill="#c9a0a0"/>
+<circle cx="1037" cy="320" r="5" fill="#c9a0a0"/>
+<circle cx="1052" cy="320" r="5" fill="#c9a0a0"/>
+<circle cx="1067" cy="320" r="5" fill="#c9a0a0"/>
+<circle cx="1082" cy="320" r="5" fill="#c9a0a0"/>
+<circle cx="1097" cy="320" r="5" fill="#c9a0a0"/>
+<circle cx="1112" cy="320" r="5" fill="#c9a0a0"/>
+<circle cx="1127" cy="320" r="5" fill="#c9a0a0"/>
+<circle cx="1022" cy="335" r="5" fill="#c9a0a0"/>
+<circle cx="1037" cy="335" r="5" fill="#c9a0a0"/>
+<circle cx="1052" cy="335" r="5" fill="#c9a0a0"/>
+<circle cx="1067" cy="335" r="5" fill="#c9a0a0"/>
+<circle cx="1082" cy="335" r="5" fill="#c9a0a0"/>
+<circle cx="1097" cy="335" r="5" fill="#c9a0a0"/>
+<circle cx="1112" cy="335" r="5" fill="#c9a0a0"/>
+<circle cx="1127" cy="335" r="5" fill="#c9a0a0"/>
+<circle cx="1022" cy="350" r="5" fill="#c9a0a0"/>
+<circle cx="1037" cy="350" r="5" fill="#c9a0a0"/>
+<circle cx="1052" cy="350" r="5" fill="#c9a0a0"/>
+<circle cx="1067" cy="350" r="5" fill="#c9a0a0"/>
+<circle cx="1082" cy="350" r="5" fill="#c9a0a0"/>
+<circle cx="1097" cy="350" r="5" fill="#c9a0a0"/>
+<circle cx="1112" cy="350" r="5" fill="#c9a0a0"/>
+<circle cx="1127" cy="350" r="5" fill="#c9a0a0"/>
+<circle cx="1022" cy="365" r="5" fill="#c9a0a0"/>
+<circle cx="1037" cy="365" r="5" fill="#c9a0a0"/>
+<circle cx="1052" cy="365" r="5" fill="#c9a0a0"/>
+<circle cx="1067" cy="365" r="5" fill="#c9a0a0"/>
+<circle cx="1082" cy="365" r="5" fill="#c9a0a0"/>
+<circle cx="1097" cy="365" r="5" fill="#c9a0a0"/>
+<circle cx="1112" cy="365" r="5" fill="#c9a0a0"/>
+<circle cx="1127" cy="365" r="5" fill="#c9a0a0"/>
+<circle cx="1022" cy="380" r="5" fill="#c9a0a0"/>
+<circle cx="1037" cy="380" r="5" fill="#c9a0a0"/>
+<circle cx="1052" cy="380" r="5" fill="#c9a0a0"/>
+<circle cx="1067" cy="380" r="5" fill="#c9a0a0"/>
+<circle cx="1082" cy="380" r="5" fill="#c9a0a0"/>
+<circle cx="1097" cy="380" r="5" fill="#c9a0a0"/>
+<circle cx="1112" cy="380" r="5" fill="#c9a0a0"/>
+<circle cx="1127" cy="380" r="5" fill="#c9a0a0"/>
+<circle cx="1022" cy="395" r="5" fill="#c9a0a0"/>
+<circle cx="1037" cy="395" r="5" fill="#c9a0a0"/>
+<circle cx="1052" cy="395" r="5" fill="#c9a0a0"/>
+<circle cx="1067" cy="395" r="5" fill="#c9a0a0"/>
+<circle cx="1082" cy="395" r="5" fill="#c9a0a0"/>
+<circle cx="1097" cy="395" r="5" fill="#c9a0a0"/>
+<circle cx="1112" cy="395" r="5" fill="#c9a0a0"/>
+<circle cx="1127" cy="395" r="5" fill="#c9a0a0"/>
+<circle cx="1022" cy="410" r="5" fill="#c9a0a0"/>
+<circle cx="1037" cy="410" r="5" fill="#c9a0a0"/>
+<circle cx="1052" cy="410" r="5" fill="#c9a0a0"/>
+<circle cx="1067" cy="410" r="5" fill="#c9a0a0"/>
+<circle cx="1082" cy="410" r="5" fill="#c9a0a0"/>
+<circle cx="1097" cy="410" r="5" fill="#c9a0a0"/>
+<circle cx="1112" cy="410" r="5" fill="#c9a0a0"/>
+<circle cx="1127" cy="410" r="5" fill="#c9a0a0"/>
+<text x="1075" y="455" font-size="19" text-anchor="middle" font-weight="bold" fill="#1c1c28">Matrice 8x8</text>
+<text x="1075" y="478" font-size="16" text-anchor="middle" font-weight="normal" fill="#1c1c28">MAX7219</text>
+<polyline points="780,260 940,260" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round"/>
+<text x="820" y="251" font-size="15" text-anchor="middle" font-weight="normal" fill="#2563eb">dati</text>
+<polyline points="780,320 940,320" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linejoin="round"/>
+<text x="820" y="311" font-size="15" text-anchor="middle" font-weight="normal" fill="#7c3aed">clock</text>
+<polyline points="780,380 940,380" fill="none" stroke="#059669" stroke-width="4" stroke-linejoin="round"/>
+<text x="820" y="371" font-size="15" text-anchor="middle" font-weight="normal" fill="#059669">selezione</text>
+</g>
+<rect x="60" y="260" width="110" height="240" rx="10" fill="#dbeafe" stroke="#1c1c28" stroke-width="3"/>
+<polyline points="170,300 260,300" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="170,460 260,460" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round"/>
+<text x="148" y="307" font-size="28" text-anchor="middle" font-weight="bold" fill="#d62828">+</text>
+<text x="148" y="468" font-size="28" text-anchor="middle" font-weight="bold" fill="#1c1c28">−</text>
+<text x="115" y="370" font-size="19" text-anchor="middle" font-weight="bold" fill="#1c1c28">Batteria</text>
+<text x="115" y="395" font-size="15" text-anchor="middle" font-weight="normal" fill="#1c1c28">Li-ion / LiPo</text>
+<text x="115" y="417" font-size="17" text-anchor="middle" font-weight="normal" fill="#1c1c28">3,7 V</text>
+<rect x="60" y="730" width="1310" height="168" rx="10" fill="#f4f4f5" stroke="#1c1c28" stroke-width="3"/>
+<text x="80" y="760" font-size="17" text-anchor="start" font-weight="normal" fill="#1c1c28">I fili sono collegati solo dove c'è un pallino: gli incroci senza pallino non si toccano.</text>
+<text x="80" y="790" font-size="17" text-anchor="start" font-weight="normal" fill="#1c1c28">Sui pin dell'ESP devono esserci al massimo 3,6 V: misurali con il multimetro prima di usarlo.</text>
+<text x="80" y="820" font-size="17" text-anchor="start" font-weight="normal" fill="#1c1c28">Per programmare con il cavo: stacca il filo CS da RX e collega GPIO0 a GND.</text>
+<text x="80" y="850" font-size="17" text-anchor="start" font-weight="normal" fill="#1c1c28">Ricarica: tieni spento l'interruttore. La batteria va su B+ e B−, il circuito su OUT+ e OUT−.</text>
+<text x="80" y="880" font-size="17" text-anchor="start" font-weight="normal" fill="#1c1c28">I colori delle due spie possono cambiare da un modulo all'altro.</text>
+</svg>
