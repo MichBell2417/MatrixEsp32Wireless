@@ -13,3 +13,6 @@ Thumbs.db
 desktop.ini
 *.log
 *.tmp
+
+# QR code del repository, solo per uso locale
+docs/qr_github.png
