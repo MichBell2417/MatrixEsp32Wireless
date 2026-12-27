@@ -211,6 +211,10 @@ load();
 </html>
 )rawliteral";
 
+// [OTA] ATTENZIONE: nella pagina di aggiornamento testi e stile sono liberi.
+// Vanno mantenuti lo script, gli id degli elementi (file, go, drop, bar, fill,
+// msg) e l'invio a /update con il campo "firmware". Un errore nello script
+// blocca il caricamento dalla pagina.
 const char UPDATE_PAGE[] PROGMEM = R"rawliteral(<!DOCTYPE html>
 <html lang="it">
 <head>
@@ -261,6 +265,7 @@ function fail(text){
   $('go').disabled=$('file').disabled=false;
 }
 
+// [OTA] NON TOCCARE: invio del firmware
 $('go').onclick=()=>{
   const data=new FormData();
   data.append('firmware',$('file').files[0]);
@@ -290,6 +295,7 @@ $('go').onclick=()=>{
   $('fill').style.width='0';
   x.send(data);
 };
+// [OTA] FINE
 </script>
 </body>
 </html>

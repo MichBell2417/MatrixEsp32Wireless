@@ -86,6 +86,10 @@ Serve [PlatformIO](https://platformio.org/). La libreria della matrice viene sca
 
 Le impostazioni salvate restano. Se compare `ERROR[11]: Invalid bootstrapping state`, stacca e ridai corrente (con GPIO0 non collegato a GND). Se un firmware caricato non si avvia, serve di nuovo il cavo.
 
+### Modificare il codice senza perdere l'aggiornamento via WiFi
+
+Nel codice le parti indispensabili sono segnate con `[OTA] NON TOCCARE`, quelle modificabili con dei limiti con `[OTA] ATTENZIONE`; le regole generali sono in cima a `src/main.cpp`. In breve: niente crash, niente blocchi e `firmware.bin` sotto i 375.000 byte.
+
 ## Uso
 
 1. Collegati alla rete `MatrixMagica`, password `matrix8x8`.

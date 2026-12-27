@@ -1,7 +1,27 @@
+// ============================================================================
+//  AGGIORNAMENTO VIA WIFI (OTA): COSA NON TOCCARE
+//
+//  Le parti indispensabili sono racchiuse tra "[OTA] NON TOCCARE" e
+//  "[OTA] FINE". "[OTA] ATTENZIONE" indica cio' che si puo' cambiare entro
+//  certi limiti. Tutto il resto si puo' modificare liberamente, con tre regole
+//  che valgono per QUALSIASI punto del codice:
+//
+//  1. Niente crash: un errore che riavvia la scheda, in setup() o in loop(),
+//     impedisce di caricare la correzione.
+//  2. Niente blocchi: niente cicli infiniti o delay() lunghi, altrimenti il
+//     server web non risponde.
+//  3. firmware.bin sotto i 375.000 byte: durante l'aggiornamento nella flash
+//     devono stare insieme il firmware vecchio e quello nuovo.
+//
+//  Se una di queste cose va storta, si recupera solo con il cavo. 
+//  Che non puoi usare perche è tutto saldato e non ha un connettore per il cavo
+// ============================================================================
 #include <Arduino.h>
+// [OTA] NON TOCCARE
 #include <ESP8266WiFi.h>
 #include <ESP8266WebServer.h>
 #include <ESP8266HTTPUpdateServer.h>
+// [OTA] FINE
 #include <DNSServer.h>
 #include <MD_MAX72xx.h>
 
@@ -11,6 +31,8 @@
 #include "web_page.h"
 
 // ---- Configurazione ----
+// [OTA] ATTENZIONE: nome e password si possono cambiare, ma la password deve
+// avere almeno 8 caratteri, altrimenti la rete non parte
 const char *AP_SSID = "MatrixMagica";
 const char *AP_PASSWORD = "matrix8x8"; // almeno 8 caratteri
 
@@ -31,9 +53,9 @@ const uint32_t WARNING_TIME = 2000;   // durata dell'avviso sulla matrice
 ADC_MODE(ADC_VCC); // l'ADC misura l'alimentazione
 
 MD_MAX72XX matrix(MD_MAX72XX::FC16_HW, PIN_DIN, PIN_CLK, PIN_CS, 1);
-ESP8266WebServer server(80);
+ESP8266WebServer server(80); // [OTA] NON TOCCARE
 DNSServer dns;
-ESP8266HTTPUpdateServer updater; // aggiornamento firmware dal browser
+ESP8266HTTPUpdateServer updater; // [OTA] NON TOCCARE: aggiornamento dal browser
 
 enum Mode : uint8_t { MODE_OFF, MODE_TEXT, MODE_IMAGE, MODE_ANIMATION, MODE_DRAW };
 
@@ -461,9 +483,11 @@ void setup() {
   matrix.clear();
   randomSeed(ESP.random());
 
+  // [OTA] NON TOCCARE: la rete da cui si aggiorna
   WiFi.persistent(false);
   WiFi.mode(WIFI_AP);
   WiFi.softAP(AP_SSID, AP_PASSWORD);
+  // [OTA] FINE
   dns.start(53, "*", WiFi.softAPIP());
 
   server.on("/", HTTP_GET, []() { server.send_P(200, "text/html", WEB_PAGE); });
@@ -475,12 +499,14 @@ void setup() {
   server.on("/settings", HTTP_POST, handleSettings);
   server.on("/off", HTTP_POST, handleOff);
   server.on("/draw", HTTP_POST, handleDraw);
+  // [OTA] NON TOCCARE, ordine compreso
   // la nostra pagina va registrata prima: ha la precedenza su quella della libreria,
   // che continua a ricevere il file (POST)
   server.on("/update", HTTP_GET, []() { server.send_P(200, "text/html", UPDATE_PAGE); });
   updater.setup(&server, "/update");
   server.onNotFound(handleNotFound);
   server.begin();
+  // [OTA] FINE
 
   Serial.print(F("\nRete: "));
   Serial.println(AP_SSID);
@@ -492,7 +518,7 @@ void setup() {
 
 void loop() {
   dns.processNextRequest();
-  server.handleClient();
+  server.handleClient(); // [OTA] NON TOCCARE: riceve il firmware
   updateBattery();
   updateDisplay();
   saveIfNeeded();
